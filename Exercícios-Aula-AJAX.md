@@ -21,6 +21,6 @@ Exercícios para praticar em casa:
       
        Neste caso a variável `resultado` passará a conter o vetor retornado na requisição.
 
-1. Crie javascript que construa uma listagem não ordenada exibindo todos os nomes retornados na requisição assíncrona. Faça como no exemplo:
+1. Crie javascript que construa uma listagem não ordenada exibindo todos os nomes retornados na requisição assíncrona. Ao fazer a requisição, o conteúdo do campo texto deve ser enviado como parâmetro (nome). Toda vez que o botão for clicado a lista deverá ser refeita, de acordo com a resposta da requisição. Faça como no exemplo:
 
 ![Exemplo AJAX](exemplo-ajax.png)
