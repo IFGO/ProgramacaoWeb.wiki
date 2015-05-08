@@ -1,6 +1,8 @@
 AJAX é um acrônimo para _**Asynchronous Javascript and XML**_. Trata-se de um mecanismo do Javascript para realização de requisições assíncronas na Web. Este recurso foi essencial para a ascensão da segunda geração da Web: a Web Social. Para mais detalhes sobre o AJAX acesse: http://www.w3schools.com/ajax/
 
-Exercícios para praticar em casa:
+> Os exemplos da aula podem ser acessados em: https://github.com/IFGO/ProgramacaoWeb/tree/master/AulaAjax
+
+### Exercícios para praticar em casa:
 
 1. Instale o WAMP em sua máquina: 
  * Windows 32 bits: http://sourceforge.net/projects/wampserver/files/WampServer%202/Wampserver%202.5/wampserver2.5-Apache-2.4.9-Mysql-5.6.17-php5.5.12-32b.exe/download
@@ -9,7 +11,7 @@ Exercícios para praticar em casa:
 1. Crie um arquivo index.html contendo um campo de texto e um botão. Defina um _label_ "Buscar nome:" para o campo de texto.
  * Coloque o arquivo HTML gerado na pasta **ajax** dentro de www no WAMP e acesse-o pelo navegador: http://localhost/ajax/index.html
 
-1. Baixe o arquivo nomes.php e coloque-o na mesma pasta **ajax**.
+1. Baixe o arquivo [nomes.php](https://raw.githubusercontent.com/IFGO/ProgramacaoWeb/9ea8b22f89e59d639dd99f4b53b0c56951535a46/AulaAjax/nomes.php) e coloque-o na mesma pasta **ajax**.
 
 1. Altere o arquivo `index.html` inserindo javascript para fazer uma requisição assíncrona ao arquivo `nomes.php` passando o parâmetro `nome` (por exemplo: nomes.php?nome=Ana). A requisição deverá ser feita sempre que o botão for pressionado.
  * A resposta dessa requisição deverá ser uma página com o JSON de um vetor contendo os nomes. Utilizando a função `eval()` execute a resposta, resultando em uma variável contendo o vetor requisitado. 
