@@ -23,4 +23,4 @@ Exercícios para praticar em casa:
 
 1. Crie javascript que construa uma listagem não ordenada exibindo todos os nomes retornados na requisição assíncrona. Faça como no exemplo:
 
-![Exemplo AJAX](../exemplo-ajax.png)
+![Exemplo AJAX](exemplo-ajax.png)
